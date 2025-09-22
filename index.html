@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Microfútbol Club</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">Microfútbol Club</h1>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#about">Sobre Nosotros</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+    <!-- Sección de Bienvenida -->
+    <section id="inicio" class="hero animate">
+      <h2>Bienvenido a Microfútbol Club</h2>
+      <img class="fu1" src="images/fu1.png" alt="">
+      <p>Pasión, técnica y velocidad en una cancha más pequeña.</p>
+      <a class="cta" href="#about">Conócenos</a>
+    </section>
+
+
+    <!-- Sección sobre el Microfútbol -->
+    <section id="about" class="container animate">
+        <img class="fut2" src="images/fut2.png" alt="">
+      <h3>¿Qué es el Microfútbol?</h3>
+      <p>
+        El microfútbol, también conocido como fútbol de salón o futsal, es una modalidad del fútbol que se juega en una cancha más pequeña, generalmente techada, con equipos de 5 jugadores.
+        A diferencia del fútbol tradicional, el microfútbol se destaca por su ritmo rápido, la técnica individual, el juego en equipo y la precisión en el pase y disparo.
+      </p>
+      <p>
+        Este deporte tuvo sus orígenes en Uruguay en la década de 1930 y se ha expandido por todo el mundo. En Colombia, el microfútbol es una disciplina muy practicada, con campeonatos locales y nacionales que promueven el talento desde edades tempranas.
+      </p>
+       
+      <h4>Reglas Básicas</h4>
+      <ul>
+        <li>Equipos de 5 jugadores (1 arquero y 4 jugadores de campo).</li>
+        <li>Duración: 2 tiempos de 20 minutos cada uno.</li>
+        <li>El balón es más pequeño y con menos rebote que el de fútbol tradicional.</li>
+        <li>No se permiten entradas fuertes ni contacto físico excesivo.</li>
+        <li>Se juega en superficie dura: cemento o madera.</li>
+      </ul>
+
+
+      <h4>Beneficios de Jugar Microfútbol</h4>
+      <ul>
+        <li>Mejora la agilidad y coordinación.</li>
+        <li>Fomenta el trabajo en equipo y la toma rápida de decisiones.</li>
+        <li>Incrementa la resistencia física y la concentración.</li>
+        <li>Desarrolla el control del balón y la técnica individual.</li>
+      </ul>
+    </section>
+
+
+    <!-- Sección de Galería (sin imágenes) -->
+    <section id="galeria" class="container animate">
+      <h3>Galería</h3>
+      <p>Explora algunos de nuestros mejores momentos en la cancha.</p>
+      <p><em>(Imágenes no disponibles actualmente)</em></p>
+    </section>
+
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="container animate">
+      <h3>Contacto</h3>
+      <p>¿Te apasiona el microfútbol? ¿Te gustaría unirte a nuestro club o simplemente saber más sobre nuestras actividades? ¡Escríbenos!</p>
+      <p>Correo: <a href="mailto:jeferson.cartagena@cun.edu.co">jeferson.cartagena@cun.edu.co</a></p>
+      <p>También puedes visitarnos en nuestras redes sociales:</p>
+      <ul>
+      </ul>
+    </section>
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>© <span id="year"></span> — Microfútbol Club. Todos los derechos reservados.</p>
+  </footer>
+
+
+  <!-- Script para mostrar el año actual automáticamente -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
